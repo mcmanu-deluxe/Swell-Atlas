@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=4">
 </head>
 <body>
   <header class="nav">
@@ -24,7 +24,7 @@
       <a href="#community">Community</a>
       <a href="#about">About</a>
     </nav>
-    <a class="nav-cta" href="mailto:hello@swellatlas.surf?subject=SWELL%20ATLAS%20%E2%80%94%20Early%20access">Get in touch <span>↗</span></a>
+    <div class="nav-actions"><a class="nav-app" href="app.html?view=discover">Open app <span>↗</span></a><a class="nav-cta" href="mailto:hello@swellatlas.surf?subject=SWELL%20ATLAS%20%E2%80%94%20Early%20access">Get in touch <span>↗</span></a></div>
   </header>
 
   <main>
@@ -56,7 +56,7 @@
     <section class="features section" id="community">
       <div class="section-label">BUILT AROUND THE SESSION <span>02</span></div>
       <div class="feature-grid">
-        <article class="feature-card feature-forecast">
+        <a class="feature-card feature-forecast" href="app.html?view=discover" aria-label="Open Discover and Read the ocean">
           <div class="feature-top"><span>01 / CONDITIONS</span><span class="feature-icon">↗</span></div>
           <div>
             <div class="wave-line"><span></span><span></span><span></span><span></span><span></span></div>
@@ -64,8 +64,8 @@
             <p>Surf forecasts and spot conditions, brought into a clearer view.</p>
           </div>
           <div class="feature-foot">FORECAST · SPOTS · CONDITIONS</div>
-        </article>
-        <article class="feature-card feature-presence">
+        </a>
+        <a class="feature-card feature-presence" href="app.html?view=community" aria-label="Open Community and Find your people">
           <div class="feature-top"><span>02 / PRESENCE</span><span class="feature-icon">◎</span></div>
           <div class="presence-visual">
             <span class="pin pin-a"></span><span class="pin pin-b"></span><span class="pin pin-c"></span>
@@ -76,7 +76,7 @@
             <p>Discover who's heading into the water and where the community is gathering.</p>
           </div>
           <div class="feature-foot">PEOPLE · PLACES · SESSIONS</div>
-        </article>
+        </a>
       </div>
       <p class="disclaimer">SWELL ATLAS is currently in concept development. Features shown describe the product vision and are not yet available.</p>
     </section>
